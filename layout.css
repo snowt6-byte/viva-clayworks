@@ -1,0 +1,55 @@
+/* Same container, row and column approach as the Rise Coffee project. */
+html { box-sizing: border-box; }
+*, *:before, *:after { box-sizing: inherit; }
+.container { width: 84%; max-width: 1072px; margin: 0 auto; }
+.row { display: flex; flex-wrap: wrap; margin: 0 -16px; }
+.col { padding: 0 16px; }
+.col-lg-4 { flex: 0 0 33.33%; max-width: 33.33%; }
+.col-lg-6 { flex: 0 0 50%; max-width: 50%; }
+.col-lg-10 { flex: 0 0 80%; max-width: 80%; }
+.row-justify-center { justify-content: center; }
+.row-align-center { align-items: center; }
+.section-padding { padding: 72px 0 80px; }
+.header-content { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.text-center { text-align: center; }
+
+/* ============================================
+   TABLET   481 to 768
+   ============================================ */
+
+@media screen and (max-width: 768px) and (min-width: 481px) {
+
+	.col-md-1  { flex-basis: 8.33%;   max-width: 8.33%; }
+	.col-md-2  { flex-basis: 16.67%;  max-width: 16.67%; }
+	.col-md-3  { flex-basis: 25.00%;  max-width: 25.00%; }
+	.col-md-4  { flex-basis: 33.33%;  max-width: 33.33%; }
+	.col-md-5  { flex-basis: 41.67%;  max-width: 41.67%; }
+	.col-md-6  { flex-basis: 50.00%;  max-width: 50.00%; }
+	.col-md-7  { flex-basis: 58.33%;  max-width: 58.33%; }
+	.col-md-8  { flex-basis: 66.67%;  max-width: 66.67%; }
+	.col-md-9  { flex-basis: 75.00%;  max-width: 75.00%; }
+	.col-md-10 { flex-basis: 83.33%;  max-width: 83.33%; }
+	.col-md-11 { flex-basis: 91.67%;  max-width: 91.67%; }
+	.col-md-12 { flex-basis: 100%;    max-width: 100%; }
+
+}
+
+/* ============================================
+   SMARTPHONE   480 and below
+   Written after the tablet block, so it wins.
+   ============================================ */
+
+@media screen and (max-width: 480px) {
+
+	.col-sm-1  { flex-basis: 8.33%;   max-width: 8.33%; }
+	.col-sm-2  { flex-basis: 16.67%;  max-width: 16.67%; }
+	.col-sm-3  { flex-basis: 25.00%;  max-width: 25.00%; }
+	.col-sm-4  { flex-basis: 33.33%;  max-width: 33.33%; }
+	.col-sm-5  { flex-basis: 41.67%;  max-width: 41.67%; }
+	.col-sm-6  { flex-basis: 50.00%;  max-width: 50.00%; }
+	.col-sm-7  { flex-basis: 58.33%;  max-width: 58.33%; }
+	.col-sm-8  { flex-basis: 66.67%;  max-width: 66.67%; }
+	.col-sm-9  { flex-basis: 75.00%;  max-width: 75.00%; }
+	.col-sm-10 { flex-basis: 83.33%;  max-width: 83.33%; }
+	.col-sm-11 { flex-basis: 91.67%;  max-width: 91.67%; }
+	.col-sm-12 { flex-basis: 100%;    max-width: 100%; }

@@ -1,0 +1,17 @@
+VIVA CLAYWORKS
+Open index.html in your web browser to start.
+
+Pages: index.html, about.html, pottery-class.html, little-otter.html.
+
+Styles: normalize.css resets browser defaults; layout.css handles containers,
+rows, columns and responsive layouts; style.css contains the visual styling.
+All photos and icons are in images/.
+
+This project uses only HTML and CSS, following the Rise Coffee example.
+Google Fonts provides Merriweather and Merriweather Sans; an internet connection
+is needed for those fonts. System fallback fonts are included.
+
+Contact goes to the footer because no separate Contact mockup was supplied.
+Book Now in the Pottery Night section opens an email booking inquiry.
+Market buttons go to the studio contact details because no market URL was supplied.
+The newsletter is display-only. Its button does not submit or collect emails.

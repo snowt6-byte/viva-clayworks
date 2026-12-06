@@ -3,7 +3,7 @@ body {
 	font-family: 'Merriweather Sans', sans-serif; 
 	font-size: 18px; 
 	line-height: 1.6; 
-	color: #1E1E1E;
+	color: #000000;
 	background-color: #FFFFFF; 
 }
 
@@ -23,7 +23,7 @@ a:hover { color: #1C3412; }
 /* HEADER */
 .topbar { font-size: 14px; padding: 5px 0; }
 
-.topbar a { color: #1E1E1E; }
+.topbar a { color: #000000; }
 
 .hamburger {
  display: none;
@@ -300,7 +300,7 @@ footer label {
 	border: 2px solid #1C3412; 
 	border-radius: 10px; 
 	background-color: #FFFFFF; 
-	color: #1E1E1E; 
+	color: #000000; 
 	margin-bottom: 8px; 
 }
 

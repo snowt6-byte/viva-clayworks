@@ -25,6 +25,20 @@ a:hover { color: #1C3412; }
 
 .topbar a { color: #1E1E1E; }
 
+.hamburger {
+ display: none;
+ width: 32px;
+ height: 24px;
+ flex-direction: column;
+ justify-content: space-between;
+}
+.hamburger-bar {
+ width: 100%;
+ height: 4px;
+ background-color: #ffffff;
+ border-radius: 2px;
+}
+
 header { padding: 20px 0; }
 .logo { 
 	font-family: 'Merriweather', serif; 
@@ -167,6 +181,7 @@ nav .active { font-weight: 700; border-bottom: 3px solid #1C3412; }
 	object-fit: cover; 
 	border-radius: 12px; 
 }
+
 
 /* QUOTATION BAND */
 .quote { 
@@ -312,6 +327,10 @@ footer .button { font-size: 18px; }
 	font-size: 14px; 
 }
 
+hamburger { display: none; }
+@media (max-width: 480px) {
+ .hamburger { display: flex; }
+}
 
 @media screen and (max-width: 768px) and (min-width: 481px) {
  h1 { font-size: 38px; }
@@ -330,6 +349,9 @@ footer .button { font-size: 18px; }
  .books { margin-top: 48px; }
  .books h2 { font-size: 26px; }
  .hours li { max-width: 360px; }
+ nav { display: none; }
+ .nav-visit { display: none; }
+ .hamburger { display: flex; }
 }
 
 
@@ -343,4 +365,14 @@ footer .button { font-size: 18px; }
  .quote img { width: 24px; }
  .wide-photo { height: 260px; }
  .story-photo { height: 360px; }
+ header { padding: 16px 6%; }
+ .logo { width: 104px; }
+ nav { display: none; }
+ .nav-visit { display: none; }
+ .hamburger { display: flex; }
 }
+
+@media (max-width: 480px) {
+ .hamburger { display: flex; }
+}
+.hamburger { display: none; }

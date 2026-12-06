@@ -35,7 +35,7 @@ a:hover { color: #1C3412; }
 .hamburger-bar {
  width: 100%;
  height: 4px;
- background-color: #ffffff;
+ background-color: #1C3412;
  border-radius: 2px;
 }
 
@@ -375,4 +375,3 @@ hamburger { display: none; }
 @media (max-width: 480px) {
  .hamburger { display: flex; }
 }
-.hamburger { display: none; }

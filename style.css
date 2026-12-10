@@ -328,9 +328,7 @@ footer .button { font-size: 18px; }
 }
 
 hamburger { display: none; }
-@media (max-width: 480px) {
- .hamburger { display: flex; }
-}
+
 
 @media screen and (max-width: 768px) and (min-width: 481px) {
  h1 { font-size: 38px; }
@@ -370,8 +368,7 @@ hamburger { display: none; }
  nav { display: none; }
  .nav-visit { display: none; }
  .hamburger { display: flex; }
-}
-
-@media (max-width: 480px) {
+ .footer-gap { margin-bottom: 100px;}
  .hamburger { display: flex; }
 }
+

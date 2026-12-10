@@ -369,7 +369,7 @@ hamburger { display: none; }
  nav { display: none; }
  .nav-visit { display: none; }
  .hamburger { display: flex; }
- .footer-gap { margin-bottom: 100px;}
+ .footer-gap { margin-bottom: 50px;}
  .hamburger { display: flex; }
 }
 

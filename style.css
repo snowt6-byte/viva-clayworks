@@ -329,6 +329,11 @@ footer .button { font-size: 18px; }
 
 hamburger { display: none; }
 
+@media screen and (min-width: 769px) {
+.pottnight-gap { margin-top: 83px;}
+}
+
+
 
 @media screen and (max-width: 768px) and (min-width: 481px) {
  h1 { font-size: 38px; }
@@ -351,6 +356,7 @@ hamburger { display: none; }
  .nav-visit { display: none; }
  .hamburger { display: flex; }
  .footer-gap { margin-bottom: 100px;}
+ .index-gap { margin-bottom: 30px;}
 }
 
 
@@ -371,5 +377,6 @@ hamburger { display: none; }
  .hamburger { display: flex; }
  .footer-gap { margin-bottom: 50px;}
  .hamburger { display: flex; }
+ .index-gap { margin-bottom: 30px;}
 }
 
